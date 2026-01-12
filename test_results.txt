@@ -1,0 +1,44 @@
+2026-01-12 04:55:06 - __main__ - INFO - ==================================================
+2026-01-12 04:55:06 - __main__ - INFO - Testing PA County Lead Engine Setup
+2026-01-12 04:55:06 - __main__ - INFO - ==================================================
+2026-01-12 04:55:06 - __main__ - INFO - 
+[Test 1] Checking dependencies...
+2026-01-12 04:55:06 - __main__ - INFO - [OK] Playwright imported successfully
+2026-01-12 04:55:06 - __main__ - INFO - [OK] playwright-stealth imported successfully
+2026-01-12 04:55:06 - __main__ - INFO - 
+[Test 2] Checking county registry...
+2026-01-12 04:55:06 - __main__ - INFO - [INFO] No counties registered yet (this is expected for a new project)
+2026-01-12 04:55:06 - __main__ - INFO - 
+[Test 3] Testing browser launch...
+2026-01-12 04:55:07 - main - INFO - Browser started successfully
+2026-01-12 04:55:07 - __main__ - INFO - [OK] Browser started successfully
+2026-01-12 04:55:07 - __main__ - INFO - 
+[Test 4] Testing page creation with stealth...
+2026-01-12 04:55:07 - __main__ - INFO - [OK] Page created with stealth settings
+2026-01-12 04:55:07 - __main__ - INFO - 
+[Test 5] Testing basic navigation...
+2026-01-12 04:55:08 - __main__ - INFO - [OK] Successfully navigated to example.com (title: Example Domain)
+2026-01-12 04:55:08 - main - INFO - Browser closed
+2026-01-12 04:55:08 - __main__ - INFO - [OK] Browser closed successfully
+2026-01-12 04:55:08 - __main__ - INFO - 
+==================================================
+2026-01-12 04:55:08 - __main__ - INFO - All tests passed! [SUCCESS]
+2026-01-12 04:55:08 - __main__ - INFO - ==================================================
+Exception ignored while calling deallocator <function _ProactorBasePipeTransport.__del__ at 0x000001A65400BCC0>:
+Traceback (most recent call last):
+  File "C:\Users\COM2-PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\proactor_events.py", line 116, in __del__
+    _warn(f"unclosed transport {self!r}", ResourceWarning, source=self)
+  File "C:\Users\COM2-PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\proactor_events.py", line 80, in __repr__
+    info.append(f'fd={self._sock.fileno()}')
+  File "C:\Users\COM2-PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\windows_utils.py", line 102, in fileno
+    raise ValueError("I/O operation on closed pipe")
+ValueError: I/O operation on closed pipe
+Exception ignored while calling deallocator <function _ProactorBasePipeTransport.__del__ at 0x000001A65400BCC0>:
+Traceback (most recent call last):
+  File "C:\Users\COM2-PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\proactor_events.py", line 116, in __del__
+    _warn(f"unclosed transport {self!r}", ResourceWarning, source=self)
+  File "C:\Users\COM2-PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\proactor_events.py", line 80, in __repr__
+    info.append(f'fd={self._sock.fileno()}')
+  File "C:\Users\COM2-PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\windows_utils.py", line 102, in fileno
+    raise ValueError("I/O operation on closed pipe")
+ValueError: I/O operation on closed pipe

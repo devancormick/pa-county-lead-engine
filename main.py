@@ -9,7 +9,7 @@ from typing import Dict, List, Optional
 from playwright.async_api import async_playwright, Browser, Page, BrowserContext
 
 try:
-    from playwright_stealth import stealth_async
+    from playwright_stealth import Stealth
     HAS_STEALTH = True
 except ImportError:
     HAS_STEALTH = False
@@ -63,11 +63,14 @@ class LeadEngine:
         
     async def close(self):
         """Close browser and cleanup"""
-        if self.context:
-            await self.context.close()
-        if self.browser:
-            await self.browser.close()
-        logger.info("Browser closed")
+        try:
+            if self.context:
+                await self.context.close()
+            if self.browser:
+                await self.browser.close()
+            logger.info("Browser closed")
+        except Exception as e:
+            logger.warning(f"Error during cleanup: {str(e)}")
         
     async def create_page(self) -> Page:
         """Create a new page with stealth settings"""
@@ -78,7 +81,8 @@ class LeadEngine:
         
         # Apply stealth settings
         if HAS_STEALTH:
-            await stealth_async(page)
+            stealth = Stealth()
+            await stealth.apply_stealth_async(page)
         
         # Set default timeout
         page.set_default_timeout(self.timeout)
